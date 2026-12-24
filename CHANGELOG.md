@@ -36,7 +36,7 @@ All notable changes to What mushroom is this? are documented here.
   new install nothing opens. A phone that holds a build from before the
   history is shown the entry of its first build with the history, once.
   The entries are for 0.2.1, 0.2.0 and 0.1.0; their Swedish and Italian
-  are not checked by a speaker yet (SPEC 3.10; PBI-2.24, #134).
+  are not checked by a speaker yet (SPEC 3.10; PBI-2.24, #134, #136).
 
 ### Changed
 
@@ -47,6 +47,17 @@ All notable changes to What mushroom is this? are documented here.
   and fails, the photo is named by the number it then has (#101).
 - The specification (`docs/SPEC.md`) is an index, and its text is in 14 section files in `docs/spec/`, unchanged (#124).
 - README: one sentence says the project was developed with the assistance of AI (#126).
+- The version is 0.2.1 (PBI-2.23, #117).
+- The specification: aligned with the app after #89 (#102); the strip
+  before the segment check (#108); the share target (#111, #114, #129);
+  the version history (#131, #132, #133, #137, #139); its index says what
+  "this file" means in the text (#141).
+- `docs/DEV_INFRASTRUCTURE.md` and `docs/NEXT_SESSION.md` say how a
+  session reads the staging file as the product office's Rules have it
+  (#143).
+- Records only (backlog, status, changelog): #100, #103, #104, #105,
+  #107, #109, #110, #112, #115, #118, #119, #120, #121, #122, #123, #125,
+  #130, #135, #138, #140 and #142.
 
 ### Fixed
 
@@ -70,7 +81,8 @@ All notable changes to What mushroom is this? are documented here.
 
 ### Added
 
-- The specification, from the approved design (#4, #7, #9, #10, #13).
+- The specification, from the approved design (#4, #7, #9, #10, #13),
+  with lines that came in with the records (#20, #22, #25, #30, #34, #44).
 - The image module: the resize to the model's image limits and the JPEG
   segment check (#5).
 - The app shell: routes, the three languages, the disclaimer at first
@@ -111,7 +123,7 @@ All notable changes to What mushroom is this? are documented here.
 - The phone's position for a new find, with the first fix within 30
   seconds for a find saved without one (#16).
 - Two failed photo loads in a row stop the queue (#27).
-- Test gaps closed (#28).
+- Test gaps closed (#28, #94).
 - The key: kept after a failed first-start clearing, and Remove offered
   when the store cannot be read (#29).
 - The store: a stricter schema, one store, and unreadable finds shown in
@@ -193,6 +205,10 @@ All notable changes to What mushroom is this? are documented here.
   step that is percent-encoded, set off by backslashes or encoded
   slashes, or written with a tab or a line break in it, is refused as a
   plain one is (#96).
+- The version is 0.2.0 (PBI-2.18, #99).
+- Records only (backlog, status, changelog): #35, #37, #43, #46, #48,
+  #51, #53, #55, #59, #60, #64, #65, #67, #70, #73, #74, #77, #80, #83,
+  #86, #88, #90, #92, #93, #97 and #98.
 
 ## Project created
 
@@ -201,4 +217,6 @@ All notable changes to What mushroom is this? are documented here.
   factoincognito/ai-project-template-v2@8d5ee3bd90cc6632a3510c497f175a748bd2790a.
 - Language pack: react-native.
 - Licence: polyform-noncommercial-1.0.0.
-- Set up by bootstrap-project.sh.
+- Set up by bootstrap-project.sh (#1).
+- Signed off to the product office's Rules and Processes (#2), and the
+  purpose and goal stated (#3).

@@ -57,13 +57,13 @@ Process P-11 § 4 (2), with the reason recorded in `memory/decisions.md`.
 **`docs/NEXT_SESSION.md`** is the staging area for reasoning, revised
 assumptions and plan changes that are not yet ready to be a backlog
 item, a decision or a doc change. It is wired into the session routine
-of the Rules: every session reads and triages it at its start (Process
-P-1 § 4 (3)), and every entry touched in a session gets a disposition
-before the session counts as clean (Process P-8 § 4). Why it is
-mandatory: in an earlier project the same kind of file was added
-mid-project, never wired into the session start, and went unread for
-nearly a month. The file and its wiring come together; one without the
-other does not work.
+of the Rules: a session searches it for the subject of its task and
+reads the entries it finds (Process P-1 § 4 (3)), and every entry
+touched in a session gets a disposition before the session counts as
+clean (Process P-8 § 4). Why it is mandatory: in an earlier project the
+same kind of file was added mid-project, never wired into the session
+start, and went unread for nearly a month. The file and its wiring come
+together; one without the other does not work.
 
 ### 4. Branch protection runbook
 
