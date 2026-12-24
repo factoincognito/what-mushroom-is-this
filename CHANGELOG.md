@@ -55,6 +55,12 @@ All notable changes to What mushroom is this? are documented here.
 - `docs/DEV_INFRASTRUCTURE.md` and `docs/NEXT_SESSION.md` say how a
   session reads the staging file as the product office's Rules have it
   (#143).
+- The product office's central scripts check and merge the pull requests
+  of this repository (product-office PO-242). The workflows
+  `changelog.yml`, a reminder after a merge, and `review.yml`, a marker
+  that nothing read, are gone; a test lets no workflow comment on a pull
+  request; the pull request template has the parts that the scripts ask
+  for (#144).
 - Records only (backlog, status, changelog): #100, #103, #104, #105,
   #107, #109, #110, #112, #115, #118, #119, #120, #121, #122, #123, #125,
   #130, #135, #138, #140 and #142.
