@@ -140,8 +140,8 @@ requires `build`.
 - **Branch names:** Process P-2 § 1 (3), e.g. `feat/udp-listener`,
   `fix/multicast-join-error`.
 - **Commit messages and PR titles:** Process P-2 § 2. Good:
-  `Add configurable UDP listener with multicast support`. Bad:
-  `Added stuff`, `WIP`, `fix`.
+  `feat(listener): add configurable UDP listener with multicast support`.
+  Bad: `Added stuff`, `WIP`, `fix`.
 - **Squash merge:** Process P-4 § 2 (4). To have GitHub delete the
   branch after the merge, turn on "Automatically delete head branches"
   in the repo settings (Settings, General, Pull Requests).
