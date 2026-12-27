@@ -61,6 +61,10 @@ All notable changes to What mushroom is this? are documented here.
   that nothing read, are gone; a test lets no workflow comment on a pull
   request; the pull request template has the parts that the scripts ask
   for (#144).
+- `README.md` says that Clead starts Crog, as an agent of its own session,
+  and that VS Code is for reading, building and debugging the code;
+  `docs/DEV_INFRASTRUCTURE.md` gives a PR title in the form that the
+  product office's Process P-2 § 2 (3) sets (#145).
 - Records only (backlog, status, changelog): #100, #103, #104, #105,
   #107, #109, #110, #112, #115, #118, #119, #120, #121, #122, #123, #125,
   #130, #135, #138, #140 and #142.
